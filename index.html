@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Apertura navideña y cumpleaños de noviembre en DO. 285 fotos para ver y descargar.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Navidad en DO">
+<meta property="og:description" content="Apertura navideña y cumpleaños de noviembre · 285 fotos para ver y descargar">
+<meta property="og:url" content="https://benjaminfd9.github.io/navidad-en-do/">
+<meta property="og:image" content="https://benjaminfd9.github.io/navidad-en-do/thumb.jpg">
+<meta property="og:image:secure_url" content="https://benjaminfd9.github.io/navidad-en-do/thumb.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://benjaminfd9.github.io/navidad-en-do/thumb.jpg">
+<link rel="icon" href="thumb.jpg">
+<title>Navidad en DO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a full-bleed photo cover, then a sticky selection bar over a masonry wall of photos. */
+:root {
+  --pine: #123326;
+  --pine-2: #1b4535;
+  --gold: #c9a24a;
+  --gold-soft: #e7d29b;
+  --berry: #b3263a;
+  --bg: #f6f7f4;
+  --surface: #ffffff;
+  --fg: #16231d;
+  --muted: #5d6b64;
+  --line: #dfe4df;
+  --tile: #e8ece8;
+  --display: "Young Serif", Georgia, "Times New Roman", serif;
+  --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c1813; --surface: #13241c; --fg: #eef2ee; --muted: #9db0a6;
+    --line: #22382d; --tile: #18291f; --pine-2: #234f3d; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0c1813; --surface: #13241c; --fg: #eef2ee; --muted: #9db0a6;
+  --line: #22382d; --tile: #18291f; --pine-2: #234f3d; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--pine); }
+button { font: inherit; cursor: pointer; }
+button:focus-visible, a:focus-visible, .tile:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* Cover */
+.cover { position: relative; min-height: min(78vh, 720px); display: grid; align-items: end; color: #fff; overflow: hidden; background: var(--pine); }
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+.cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,28,20,.15) 0%, rgba(10,28,20,.25) 45%, rgba(10,28,20,.88) 100%); }
+.cover-inner { position: relative; z-index: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding-block: 48px 40px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 14px; }
+.eyebrow { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-soft); font-weight: 600; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.eyebrow .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--gold); }
+h1 { font-family: var(--display); font-weight: 400; font-size: clamp(44px, 9vw, 96px); line-height: .95; margin: 0; text-wrap: balance; letter-spacing: -.01em; }
+h1 .and { color: var(--gold-soft); }
+.sub { font-family: var(--display); font-size: clamp(20px, 3.4vw, 30px); margin: 0; color: #f3efe2; text-wrap: balance; }
+.cover-meta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.cover-btn { border: 0; border-radius: 999px; padding: 12px 20px; font-weight: 600; background: var(--gold); color: #1a1407; }
+.cover-btn.ghost { background: rgba(255,255,255,.14); color: #fff; backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,.3); }
+.garland { position: absolute; z-index: 1; top: 0; left: 0; right: 0; height: 6px; background: repeating-linear-gradient(90deg, var(--berry) 0 18px, var(--gold) 18px 36px, #2f7a55 36px 54px); opacity: .9; }
+
+/* Bar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar-inner { max-width: 1200px; margin: 0 auto; padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.count { font-weight: 600; margin-right: auto; font-variant-numeric: tabular-nums; min-width: 0; }
+.count small { color: var(--muted); font-weight: 400; }
+.btn { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 8px 14px; font-weight: 500; }
+.btn.primary { background: var(--pine-2); color: #fff; border-color: var(--pine-2); }
+.btn.primary[disabled] { opacity: .45; cursor: default; }
+.btn.on { background: var(--gold); border-color: var(--gold); color: #1a1407; }
+
+/* Wall */
+main { max-width: 1200px; margin: 0 auto; padding-block: 20px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.note { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+.wall { columns: 4 240px; column-gap: 10px; }
+.tile { position: relative; display: block; width: 100%; margin: 0 0 10px; break-inside: avoid; border: 0; padding: 0; background: var(--tile); border-radius: 6px; overflow: hidden; }
+.tile img { display: block; width: 100%; height: auto; transition: transform .35s ease; }
+.tile:hover img { transform: scale(1.025); }
+.tile .num { position: absolute; left: 8px; bottom: 8px; font-size: 11px; font-weight: 600; color: #fff; background: rgba(0,0,0,.45); padding: 2px 7px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+.check { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border-radius: 50%; border: 2px solid #fff; background: rgba(0,0,0,.25); display: grid; place-items: center; opacity: 0; transition: opacity .2s; }
+.check svg { width: 16px; height: 16px; opacity: 0; }
+body.selecting .check, .tile.sel .check { opacity: 1; }
+.tile.sel .check { background: var(--gold); border-color: var(--gold); }
+.tile.sel .check svg { opacity: 1; }
+.tile.sel img { transform: scale(.94); }
+.tile.sel { outline: 3px solid var(--gold); outline-offset: -3px; }
+
+/* Viewer */
+.viewer { position: fixed; inset: 0; z-index: 40; background: rgba(6,14,10,.96); display: grid; grid-template-rows: auto 1fr; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.v-top { display: flex; gap: 8px; align-items: center; padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px)); color: #fff; flex-wrap: wrap; }
+.v-top .v-title { margin-right: auto; font-variant-numeric: tabular-nums; }
+.v-top .btn { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.2); color: #fff; }
+.v-top .btn.primary { background: var(--gold); border-color: var(--gold); color: #1a1407; }
+.v-stage { position: relative; display: grid; place-items: center; min-height: 0; padding: 0 56px 16px; }
+.v-stage img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 4px; }
+.v-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.12); color: #fff; font-size: 22px; }
+.v-prev { left: max(6px, env(safe-area-inset-left, 0px)); } .v-next { right: max(6px, env(safe-area-inset-right, 0px)); }
+
+.stepper { position: fixed; z-index: 25; right: max(16px, calc(env(safe-area-inset-right, 0px) + 12px)); bottom: calc(24px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 10px; }
+.stepper button { width: 52px; height: 52px; border-radius: 50%; border: 0; background: var(--pine-2); color: #fff; box-shadow: 0 6px 20px rgba(0,0,0,.25); display: grid; place-items: center; }
+.stepper button svg { width: 22px; height: 22px; }
+.stepper button:hover { background: var(--pine); }
+.stepper button[disabled] { opacity: .35; cursor: default; }
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 50; background: var(--pine); color: #fff; padding: 10px 16px; border-radius: 10px; box-shadow: 0 6px 24px rgba(0,0,0,.25); max-width: calc(100% - 32px); }
+footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 16px 40px; }
+@media (max-width: 520px) { .wall { columns: 2 140px; column-gap: 6px; } .tile { margin-bottom: 6px; } .v-stage { padding: 0 8px 12px; } .v-nav { display: none; } }
+@media (prefers-reduced-motion: reduce) { .tile img, .check { transition: none; } }
+
+html,body{margin:0} img{max-width:100%} [hidden]{display:none!important} :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="garland" aria-hidden="true"></div>
+  <img id="coverImg" alt="Árbol de Navidad en la oficina de DO" src="">
+  <div class="cover-inner">
+    <div class="eyebrow"><span>27 de noviembre de 2026</span><span class="dot"></span><span id="eyebrowCount">Álbum de fotos</span></div>
+    <h1>Navidad <span class="and">en</span> DO</h1>
+    <p class="sub">Apertura navideña y cumpleaños de noviembre</p>
+    <div class="cover-meta">
+      <button class="cover-btn" id="goWall" type="button">Ver las fotos</button>
+      <button class="cover-btn ghost" id="coverSelect" type="button">Elegir fotos para descargar</button>
+    </div>
+  </div>
+</header>
+
+<div class="bar" id="bar">
+  <div class="bar-inner">
+    <div class="count" id="count">Cargando fotos…</div>
+    <button class="btn" id="toggleSelect" type="button">Seleccionar</button>
+    <button class="btn" id="selectAll" type="button" hidden>Todas</button>
+    <button class="btn" id="clearSel" type="button" hidden>Quitar selección</button>
+    <button class="btn primary" id="downloadSel" type="button" disabled hidden>Descargar</button>
+  </div>
+</div>
+
+<main id="wallTop">
+  <p class="note" id="note">Toca una foto para verla grande. Para bajar varias, pulsa «Seleccionar», marca las que quieras y luego «Descargar». No hace falta registrarse.</p>
+  <div class="wall" id="wall"></div>
+</main>
+<footer>Fotos: Benji Prods · Navidad en DO 2026</footer>
+
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <div class="v-top">
+    <span class="v-title" id="vTitle"></span>
+    <button class="btn" id="vSel" type="button">Seleccionar</button>
+    <button class="btn primary" id="vDown" type="button">Descargar esta</button>
+    <button class="btn" id="vClose" type="button" aria-label="Cerrar">Cerrar</button>
+  </div>
+  <div class="v-stage">
+    <button class="v-nav v-prev" id="vPrev" type="button" aria-label="Anterior">‹</button>
+    <img id="vImg" alt="">
+    <button class="v-nav v-next" id="vNext" type="button" aria-label="Siguiente">›</button>
+  </div>
+</div>
+<div class="stepper" aria-label="Moverse por el álbum">
+  <button type="button" id="stepUp" aria-label="Subir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button>
+  <button type="button" id="stepDown" aria-label="Bajar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  let photos = [];
+  const selected = new Set();
+  let selecting = false, current = -1, downloads = null, busy = false;
+  const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="#1a1407" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+  function nice(i) { return 'Navidad-DO-' + String(i + 1).padStart(3, '0') + '.jpg'; }
+  function toast(msg, ms) {
+    const t = $('toast'); t.textContent = msg; t.hidden = false;
+    clearTimeout(toast._t); if (ms !== 0) toast._t = setTimeout(() => { t.hidden = true; }, ms || 3200);
+  }
+
+  function render() {
+    const wall = $('wall'); const frag = document.createDocumentFragment();
+    photos.forEach((p, i) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'tile'; b.dataset.i = i;
+      b.setAttribute('aria-label', 'Foto ' + (i + 1));
+      const img = document.createElement('img');
+      img.loading = 'lazy'; img.decoding = 'async'; img.alt = 'Foto ' + (i + 1) + ' de la celebración';
+      img.width = p.w; img.height = p.h; img.src = 'fotos/' + p.f;
+      const n = document.createElement('span'); n.className = 'num'; n.textContent = i + 1;
+      const c = document.createElement('span'); c.className = 'check'; c.innerHTML = CHECK;
+      b.append(img, n, c); frag.append(b);
+    });
+    wall.replaceChildren(frag);
+    updateBar();
+  }
+
+  function updateBar() {
+    const n = selected.size;
+    $('count').innerHTML = '';
+    const strong = document.createElement('span');
+    strong.textContent = selecting ? (n + (n === 1 ? ' foto elegida' : ' fotos elegidas')) : (photos.length + ' fotos');
+    $('count').append(strong);
+    if (!selecting) { const s = document.createElement('small'); s.textContent = ' · 27 nov 2026'; $('count').append(s); }
+    $('toggleSelect').textContent = selecting ? 'Listo' : 'Seleccionar';
+    $('toggleSelect').classList.toggle('on', selecting);
+    $('selectAll').hidden = !selecting;
+    $('clearSel').hidden = !selecting || n === 0;
+    $('downloadSel').hidden = !(downloads && (selecting || n > 0));
+    $('downloadSel').disabled = n === 0 || busy;
+    $('downloadSel').textContent = n ? 'Descargar ' + n : 'Descargar';
+    document.body.classList.toggle('selecting', selecting);
+    document.querySelectorAll('.tile').forEach((t) => t.classList.toggle('sel', selected.has(+t.dataset.i)));
+    if (current >= 0) $('vSel').textContent = selected.has(current) ? 'Quitar de la selección' : 'Seleccionar';
+  }
+
+  function setSelecting(on) { selecting = on; updateBar(); }
+  function toggle(i) { selected.has(i) ? selected.delete(i) : selected.add(i); updateBar(); }
+
+  $('wall').addEventListener('click', (e) => {
+    const t = e.target.closest('.tile'); if (!t) return;
+    const i = +t.dataset.i;
+    if (selecting) toggle(i); else openViewer(i);
+  });
+  $('toggleSelect').onclick = () => setSelecting(!selecting);
+  $('selectAll').onclick = () => { photos.forEach((_, i) => selected.add(i)); updateBar(); };
+  $('clearSel').onclick = () => { selected.clear(); updateBar(); };
+  $('goWall').onclick = () => $('bar').scrollIntoView({ behavior: 'smooth' });
+  $('coverSelect').onclick = () => { setSelecting(true); $('bar').scrollIntoView({ behavior: 'smooth' }); };
+
+  // Viewer
+  function openViewer(i) { current = i; showCurrent(); $('viewer').hidden = false; document.body.style.overflow = 'hidden'; $('vClose').focus(); }
+  function closeViewer() { $('viewer').hidden = true; document.body.style.overflow = ''; const t = document.querySelector('.tile[data-i="' + current + '"]'); current = -1; if (t) t.focus(); }
+  function showCurrent() { const p = photos[current]; $('vImg').src = 'fotos/' + p.f; $('vImg').alt = 'Foto ' + (current + 1); $('vTitle').textContent = 'Foto ' + (current + 1) + ' de ' + photos.length; updateBar(); }
+  function step(d) { current = (current + d + photos.length) % photos.length; showCurrent(); }
+  $('vClose').onclick = closeViewer; $('vPrev').onclick = () => step(-1); $('vNext').onclick = () => step(1);
+  $('vSel').onclick = () => toggle(current);
+  document.addEventListener('keydown', (e) => {
+    if ($('viewer').hidden) return;
+    if (e.key === 'Escape') closeViewer(); else if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'ArrowRight') step(1);
+  });
+  let sx = null;
+  $('viewer').addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; }, { passive: true });
+  $('viewer').addEventListener('touchend', (e) => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1); sx = null; });
+
+  // Downloads
+  function explain(err) {
+    const c = err && err.code;
+    if (c === 'declined') return 'Descarga cancelada.';
+    if (c === 'rate_limited') return 'Espera un momento y vuelve a intentarlo.';
+    if (c === 'host_unavailable') return 'Esta app no puede guardar archivos. Abre el álbum en un navegador o en una computadora.';
+    if (c === 'too_large') return 'Son demasiadas fotos de una vez. Elige menos y descarga en partes.';
+    return 'No se pudo descargar aquí. Prueba desde un navegador.';
+  }
+  async function getBlob(p) { const r = await fetch('fotos/' + p.f); if (!r.ok) throw new Error('foto'); return r.blob(); }
+
+  $('vDown').onclick = async () => {
+    if (!downloads || busy) return;
+    busy = true; updateBar();
+    try {
+      const blob = await getBlob(photos[current]);
+      const res = await downloads.save({ filename: nice(current), data: blob });
+      if (res.status === 'saved') toast('Foto guardada.');
+    } catch (err) { toast(err && err.code ? explain(err) : 'No se pudo cargar la foto. Revisa tu conexión.'); }
+    busy = false; updateBar();
+  };
+
+  $('downloadSel').onclick = async () => {
+    if (!downloads || busy || !selected.size) return;
+    const list = [...selected].sort((a, b) => a - b);
+    busy = true; updateBar();
+    try {
+      if (list.length === 1) {
+        const blob = await getBlob(photos[list[0]]);
+        const res = await downloads.save({ filename: nice(list[0]), data: blob });
+        if (res.status === 'saved') toast('Foto guardada.');
+      } else {
+        if (typeof JSZip === 'undefined') throw new Error('zip');
+        const zip = new JSZip(); let done = 0;
+        const queue = list.slice();
+        async function worker() { while (queue.length) { const i = queue.shift(); zip.file(nice(i), await getBlob(photos[i])); done++; toast('Preparando ' + done + ' de ' + list.length + ' fotos…', 0); } }
+        await Promise.all([worker(), worker(), worker(), worker()]);
+        toast('Armando el archivo…', 0);
+        const blob = await zip.generateAsync({ type: 'blob', compression: 'STORE' });
+        const res = await downloads.save({ filename: 'Navidad-en-DO-' + list.length + '-fotos.zip', data: blob });
+        if (res.status === 'saved') toast(list.length + ' fotos guardadas en un .zip.');
+        else $('toast').hidden = true;
+      }
+    } catch (err) { toast(err && err.code ? explain(err) : 'No se pudieron preparar las fotos. Revisa tu conexión e inténtalo otra vez.'); }
+    busy = false; updateBar();
+  };
+
+  // Step buttons: move about one screen at a time
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function stepScroll(dir) { window.scrollBy({ top: dir * Math.round(window.innerHeight * 0.8), behavior: reduce ? 'auto' : 'smooth' }); }
+  $('stepUp').onclick = () => stepScroll(-1);
+  $('stepDown').onclick = () => stepScroll(1);
+  function syncSteps() {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    $('stepUp').disabled = window.scrollY <= 2;
+    $('stepDown').disabled = window.scrollY >= max - 2;
+  }
+  window.addEventListener('scroll', syncSteps, { passive: true });
+  window.addEventListener('resize', syncSteps);
+  setTimeout(syncSteps, 500);
+
+  // Boot
+  fetch('photos.json').then((r) => r.json()).then((data) => {
+    photos = data.photos;
+    const ci = Math.max(0, photos.findIndex((p) => p.f === data.cover));
+    $('coverImg').src = data.coverFile || ('fotos/' + photos[ci].f);
+    $('eyebrowCount').textContent = photos.length + ' fotos';
+    render();
+  }).catch(() => { $('count').textContent = 'No se pudieron cargar las fotos.'; });
+
+  downloads = {
+    save({ filename, data }) {
+      return new Promise((resolve) => {
+        const url = URL.createObjectURL(data);
+        const a = document.createElement('a');
+        a.href = url; a.download = filename; a.rel = 'noopener';
+        document.body.append(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 60000);
+        resolve({ status: 'saved' });
+      });
+    }
+  };
+  updateBar();
+})();
+</script>
+
+</body>
+</html>
